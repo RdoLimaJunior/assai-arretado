@@ -1,0 +1,7 @@
+{
+  "name": "Assai Arretado - Jornada de Sabor",
+  "description": "Uma experiência interativa e gamificada para os amantes de açaí. Crie seu açaí, complete missões na loja, ganhe badges e divirta-se com a nossa roleta de prêmios.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
